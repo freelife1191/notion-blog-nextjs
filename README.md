@@ -32,7 +32,7 @@ npm install -D prettier prettier-plugin-tailwindcss
 }
 ```
 
-## 22. shadcn/ui 설치 (with Layout UI)
+## 22. shadcn/ui 설치 (wit Layout UI)
 https://gymcoding.notion.site/shadcn-ui-wit-Layout-UI-19a6a10d310b80b4a935da1acc070dd4
 
 ```bash
